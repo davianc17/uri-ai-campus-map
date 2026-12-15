@@ -6,6 +6,10 @@ An interactive web application exploring the relationship between artificial int
 
 [Explore the Interactive Campus Map](https://davianc17.github.io/uri-ai-campus-map/)
 
+## Application Preview
+
+![Interactive Campus AI Usage Map](campus-map.png)
+
 ## Project Overview
 
 Developed as part of HPR 100, an Honors First-Year Seminar at the University of Rhode Island, this project investigates how students use artificial intelligence across different campus environments.
