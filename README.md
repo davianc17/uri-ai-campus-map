@@ -1,6 +1,9 @@
+
 # AI Across URI — Interactive Campus Map
 
 An interactive web application exploring the relationship between artificial intelligence, physical spaces, and student behavior at the University of Rhode Island.
+
+**Project Status: Completed | December 2026**
 
 ## Live Demonstration
 
@@ -15,6 +18,8 @@ An interactive web application exploring the relationship between artificial int
 Developed as part of HPR 100, an Honors First-Year Seminar at the University of Rhode Island, this project investigates how students use artificial intelligence across different campus environments.
 
 Using survey data collected from 50 students, the application transforms research findings into an interactive geographic visualization, allowing users to explore patterns of AI usage across campus.
+
+The completed application is publicly accessible through GitHub Pages.
 
 ## Features
 
@@ -32,6 +37,7 @@ Using survey data collected from 50 students, the application transforms researc
 | HTML | Application structure |
 | CSS | Interface design and styling |
 | JavaScript | Interactive functionality and data visualization |
+| Git | Version control |
 | GitHub Pages | Web hosting and deployment |
 
 ## Research Methodology
@@ -41,20 +47,43 @@ Using survey data collected from 50 students, the application transforms researc
 3. Organized survey findings by campus location.
 4. Developed an interactive geographic visualization.
 5. Refined the application based on feedback and research findings.
+6. Published the completed application through GitHub Pages.
+
+## Key Findings
+
+Of the 50 students surveyed, 46 reported using artificial intelligence.
+
+| Campus Location | Reported AI Usage |
+|---|---:|
+| Residence Halls | 87% |
+| Academic Buildings | 74% |
+| Carothers Library | 43% |
+| Communal Spaces | 33% |
+
+Percentages represent reported usage among AI users. Respondents could select multiple locations.
 
 ## Repository Structure
 
-    uri-ai-campus-map/
-    ├── index.html    # Web application
-    └── README.md     # Project documentation
+```
+uri-ai-campus-map/
+├── index.html       # Application structure, logic, and map data
+├── style.css        # Application styling
+├── Campus-Map.png   # Screenshot of the completed application
+└── README.md        # Project documentation
+```
 
 ## Running Locally
 
 Clone the repository:
 
-    git clone https://github.com/davianc17/uri-ai-campus-map.git
+```bash
+git clone https://github.com/davianc17/uri-ai-campus-map.git
+cd uri-ai-campus-map
+```
 
-Open index.html in a web browser.
+Open `index.html` in a web browser.
+
+No additional dependencies or installation are required.
 
 Alternatively, access the live demonstration through GitHub Pages.
 
@@ -65,8 +94,10 @@ Alternatively, access the live demonstration through GitHub Pages.
 - Survey design and data analysis
 - User interface design
 - Technical documentation
+- Version control
 - Web application deployment
 - Iterative software development
+- Separation of application structure and styling
 
 ## Limitations
 
@@ -75,12 +106,14 @@ Alternatively, access the live demonstration through GitHub Pages.
 - Geographic visualizations represent reported usage rather than real-time AI activity.
 - Building locations and visual representations are approximate.
 
-## Future Improvements
+## Potential Extensions
 
-- Expand the survey sample across academic years and disciplines.
-- Introduce additional filtering and data exploration features.
-- Improve mobile accessibility.
-- Explore automated data processing and visualization.
+Although the original project is complete, potential extensions include:
+
+- Expanding the survey sample across academic years and disciplines.
+- Introducing additional filtering and data exploration features.
+- Improving mobile accessibility.
+- Automating data processing and visualization.
 
 ## Author
 
