@@ -8,7 +8,7 @@ An interactive web application exploring the relationship between artificial int
 
 ## Application Preview
 
-![Interactive Campus AI Usage Map](campus-map.png)
+![Interactive Campus AI Usage Map](Campus-Map.png)
 
 ## Project Overview
 
